@@ -1,5 +1,8 @@
 <h1 align="center">UltraCore-RFT</h1>
-<p align="center"><sub>CENTRAL RESEARCH / MATHEMATICAL FOUNDATIONS / EVIDENCE HUB</sub></p>
+<p align="center">
+  <sub>RFT — RESONANT FIELD THEORY · SIRM — SYNTHETIC INTELLIGENCE REASONING MODEL</sub><br>
+  <sub>CENTRAL RESEARCH / MATHEMATICAL FOUNDATIONS / EVIDENCE HUB</sub>
+</p>
 
 <p align="center">
   <a href="https://github.com/RFT-SIRM/Evgeny-Theorem/blob/main/THEOREM.md"><img src="docs/badges/01-evgeny-theorem.svg" width="148" height="30" alt="Evgeny's Theorem, Lean-checked fourth-moment identity"></a>&nbsp;&nbsp;<a href="https://github.com/RFT-SIRM/Phi-Genesis/blob/main/docs/verified-results.md"><img src="docs/badges/02-phi-genesis.svg" width="148" height="30" alt="Phi-Genesis spectral convergence and quadratic root shift"></a>&nbsp;&nbsp;<a href="https://github.com/RFT-SIRM/Evgeny-s-Theory-of-Everything/blob/main/DISSERTATION.md"><img src="docs/badges/03-theory-of-everything.svg" width="148" height="30" alt="Evgeny's Theory of Everything research synthesis"></a>&nbsp;&nbsp;<a href="https://github.com/RFT-SIRM/General-Field-Theory"><img src="docs/badges/04-general-field-theory.svg" width="148" height="30" alt="General Field Theory finite-graph field model"></a>&nbsp;&nbsp;<a href="https://github.com/RFT-SIRM/RFT-Cosmology-Genesis"><img src="docs/badges/05-cosmology-genesis.svg" width="148" height="30" alt="RFT Cosmology Genesis exact invariant and cosmology research"></a>
@@ -8,8 +11,6 @@
 <p align="center">
   <a href="https://github.com/RFT-SIRM/ARITHION/releases/tag/v0.2.1"><img src="docs/badges/06-arithion.svg" width="148" height="30" alt="ARITHION exact mathematical computing release v0.2.1"></a>&nbsp;&nbsp;<a href="https://github.com/RFT-SIRM/RFT-QPU-Sierpinski/releases/tag/v1.1.0"><img src="docs/badges/07-qpu-sierpinski.svg" width="148" height="30" alt="RFT QPU Sierpinski proposed quantum-processing architecture"></a>&nbsp;&nbsp;<a href="https://github.com/RFT-SIRM/SIRM-Financial-Infrastructure/blob/main/docs/STATUS_AT_A_GLANCE.md"><img src="docs/badges/08-sirm-financial.svg" width="148" height="30" alt="SIRM Financial Infrastructure formal financial-state model"></a>&nbsp;&nbsp;<a href="https://github.com/RFT-SIRM/RFT-Riemann-Hypothesis/blob/main/CURRENT_STATUS.md"><img src="docs/badges/09-riemann-research.svg" width="148" height="30" alt="RFT Riemann Hypothesis research, not a claimed proof"></a>&nbsp;&nbsp;<a href="https://rft-sirm.github.io/UltraCore-RFT/"><img src="docs/badges/15-ultracore-hub.svg" width="148" height="30" alt="UltraCore RFT central research and evidence hub"></a>
 </p>
-
-<p align="center"><sub>RFT — Resonant Field Theory · SIRM — Synthetic Intelligence Reasoning Model</sub></p>
 
 ## Core development portfolio
 
