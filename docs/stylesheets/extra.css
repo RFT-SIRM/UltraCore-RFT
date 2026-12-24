@@ -204,3 +204,20 @@
 [data-md-color-scheme="slate"] .uc-stat strong {
   color: #a8ccff;
 }
+
+
+/* UltraCore inverted research network: rounded connector badges, distinct from GFT. */
+.uc-badge-pyramid{max-width:900px;margin:1.25rem auto 1.7rem;padding:1.05rem .9rem 1rem;border:1px solid #293d5b;border-radius:18px;background:radial-gradient(ellipse at 50% 0%,rgba(110,139,197,.16),transparent 62%),linear-gradient(155deg,#101d33,#0b1527 72%);box-shadow:0 12px 34px rgba(5,17,35,.18),inset 0 1px 0 rgba(255,255,255,.045)}
+.uc-badge-intro,.uc-badge-caption{color:#aebdd3;text-align:center;font-size:.66rem;font-weight:800;letter-spacing:.13em;line-height:1.5}
+.uc-badge-intro{margin:0 0 .85rem}
+.uc-badge-caption{margin:.85rem 0 0;color:#8ea4c4;letter-spacing:.09em}
+.uc-badge-tier{margin:0 auto .55rem}
+.uc-badge-tier-label{margin:0 0 .32rem;color:#8198b8;text-align:center;font-size:.59rem;font-weight:800;letter-spacing:.1em;line-height:1.35}
+.uc-badge-tier-items{display:flex;justify-content:center;align-items:center;flex-wrap:nowrap;gap:.42rem}
+.uc-badge-tier-items a{display:inline-flex;flex:0 0 auto;border-radius:8px;text-decoration:none!important;transition:transform .18s ease,filter .18s ease}
+.uc-badge-tier-items a:hover{transform:translateY(-2px);filter:brightness(1.12)}
+.uc-badge-tier-items img{display:block;width:148px;height:30px;max-width:none}
+@media(max-width:820px){.uc-badge-tier-items{flex-wrap:wrap}}
+@media(max-width:520px){.uc-badge-pyramid{padding:.85rem .45rem}.uc-badge-tier-items{gap:.32rem}.uc-badge-tier-items img{width:140px;height:28px}.uc-badge-intro{font-size:.59rem}.uc-badge-caption{font-size:.57rem}}
+@media(prefers-reduced-motion:reduce){.uc-badge-tier-items a{transition:none}.uc-badge-tier-items a:hover{transform:none}}
+[data-md-color-scheme="slate"] .uc-badge-pyramid{border-color:#354a69;box-shadow:0 12px 34px rgba(0,0,0,.22),inset 0 1px 0 rgba(255,255,255,.05)}
