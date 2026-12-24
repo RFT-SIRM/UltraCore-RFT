@@ -1,36 +1,16 @@
-# UltraCore-RFT — Mathematical Foundations, Evidence, and Systems
-
-**The RFT-SIRM research and engineering hub:** a coordinated portfolio spanning machine-checked mathematics, recursive spectral research, a proposed Sierpiński/SU(2) quantum-processing architecture, and a Lean-formalized financial-state model. Each workstream has its own definitions, source repository, tests, and evidence boundary. **RFT** means **Resonant Field Theory** (резонансная теория поля); **SIRM** means **Synthetic Intelligence Reasoning Model** (Синтетическая интеллектуальная модель рассуждений).
-
-<p align="center"><sub>THE RFT-SIRM RESEARCH NETWORK · AN INVERTED FIVE-TIER ARCHITECTURE</sub></p>
+<h1 align="center">UltraCore-RFT</h1>
+<p align="center"><sub>CENTRAL RESEARCH / MATHEMATICAL FOUNDATIONS / EVIDENCE HUB</sub></p>
 
 <p align="center">
-  <sub>01 · MATHEMATICAL FOUNDATIONS & RESEARCH</sub><br>
   <a href="https://github.com/RFT-SIRM/Evgeny-Theorem/blob/main/THEOREM.md"><img src="docs/badges/01-evgeny-theorem.svg" width="148" height="30" alt="Evgeny's Theorem, Lean-checked fourth-moment identity"></a>&nbsp;&nbsp;<a href="https://github.com/RFT-SIRM/Phi-Genesis/blob/main/docs/verified-results.md"><img src="docs/badges/02-phi-genesis.svg" width="148" height="30" alt="Phi-Genesis spectral convergence and quadratic root shift"></a>&nbsp;&nbsp;<a href="https://github.com/RFT-SIRM/Evgeny-s-Theory-of-Everything/blob/main/DISSERTATION.md"><img src="docs/badges/03-theory-of-everything.svg" width="148" height="30" alt="Evgeny's Theory of Everything research synthesis"></a>&nbsp;&nbsp;<a href="https://github.com/RFT-SIRM/General-Field-Theory"><img src="docs/badges/04-general-field-theory.svg" width="148" height="30" alt="General Field Theory finite-graph field model"></a>&nbsp;&nbsp;<a href="https://github.com/RFT-SIRM/RFT-Cosmology-Genesis"><img src="docs/badges/05-cosmology-genesis.svg" width="148" height="30" alt="RFT Cosmology Genesis exact invariant and cosmology research"></a>
 </p>
 
 <p align="center">
-  <sub>02 · COMPUTATION & APPLICATION PLATFORMS</sub><br>
-  <a href="https://github.com/RFT-SIRM/ARITHION/releases/tag/v0.2.1"><img src="docs/badges/06-arithion.svg" width="148" height="30" alt="ARITHION exact mathematical computing release v0.2.1"></a>&nbsp;&nbsp;<a href="https://github.com/RFT-SIRM/RFT-QPU-Sierpinski/releases/tag/v1.1.0"><img src="docs/badges/07-qpu-sierpinski.svg" width="148" height="30" alt="RFT QPU Sierpinski proposed quantum-processing architecture"></a>&nbsp;&nbsp;<a href="https://github.com/RFT-SIRM/SIRM-Financial-Infrastructure/blob/main/docs/STATUS_AT_A_GLANCE.md"><img src="docs/badges/08-sirm-financial.svg" width="148" height="30" alt="SIRM Financial Infrastructure formal financial-state model"></a>&nbsp;&nbsp;<a href="https://github.com/RFT-SIRM/RFT-Riemann-Hypothesis/blob/main/CURRENT_STATUS.md"><img src="docs/badges/09-riemann-research.svg" width="148" height="30" alt="RFT Riemann Hypothesis research, not a claimed proof"></a>
+  <a href="https://github.com/RFT-SIRM/ARITHION/releases/tag/v0.2.1"><img src="docs/badges/06-arithion.svg" width="148" height="30" alt="ARITHION exact mathematical computing release v0.2.1"></a>&nbsp;&nbsp;<a href="https://github.com/RFT-SIRM/RFT-QPU-Sierpinski/releases/tag/v1.1.0"><img src="docs/badges/07-qpu-sierpinski.svg" width="148" height="30" alt="RFT QPU Sierpinski proposed quantum-processing architecture"></a>&nbsp;&nbsp;<a href="https://github.com/RFT-SIRM/SIRM-Financial-Infrastructure/blob/main/docs/STATUS_AT_A_GLANCE.md"><img src="docs/badges/08-sirm-financial.svg" width="148" height="30" alt="SIRM Financial Infrastructure formal financial-state model"></a>&nbsp;&nbsp;<a href="https://github.com/RFT-SIRM/RFT-Riemann-Hypothesis/blob/main/CURRENT_STATUS.md"><img src="docs/badges/09-riemann-research.svg" width="148" height="30" alt="RFT Riemann Hypothesis research, not a claimed proof"></a>&nbsp;&nbsp;<a href="https://rft-sirm.github.io/UltraCore-RFT/"><img src="docs/badges/15-ultracore-hub.svg" width="148" height="30" alt="UltraCore RFT central research and evidence hub"></a>
 </p>
 
-<p align="center">
-  <sub>03 · HISTORICAL ENGINEERING ROOTS · ARCHIVED</sub><br>
-  <a href="https://github.com/RFT-SIRM/Rift-Network"><img src="docs/badges/10-rift-network-archive.svg" width="148" height="30" alt="Archived Rift Network engineering repository"></a>&nbsp;&nbsp;<a href="https://github.com/RFT-SIRM/Rift-L1-Blockchain"><img src="docs/badges/11-rift-l1-archive.svg" width="148" height="30" alt="Archived Rift L1 Blockchain engineering repository"></a>&nbsp;&nbsp;<a href="https://github.com/RFT-SIRM/agave-rift-scheduler"><img src="docs/badges/12-agave-scheduler-archive.svg" width="148" height="30" alt="Archived Agave Rift Scheduler engineering repository"></a>
-</p>
-
-<p align="center">
-  <sub>04 · FORMAL VERIFICATION & REPRODUCIBILITY</sub><br>
-  <a href="https://github.com/RFT-SIRM/Evgeny-Theorem/tree/main/formalization"><img src="docs/badges/13-lean-formalization.svg" width="148" height="30" alt="Lean 4 formalization and kernel-checked proof sources"></a>&nbsp;&nbsp;<a href="https://github.com/RFT-SIRM/UltraCore-RFT/blob/main/docs/results.md"><img src="docs/badges/14-evidence-ci.svg" width="148" height="30" alt="UltraCore results, reproducibility and evidence register"></a>
-</p>
-
-<p align="center">
-  <sub>05 · CONVERGENCE POINT</sub><br>
-  <a href="https://rft-sirm.github.io/UltraCore-RFT/"><img src="docs/badges/15-ultracore-hub.svg" width="148" height="30" alt="UltraCore RFT central research and evidence hub"></a>
-</p>
-
-<p align="center"><sub>FIVE RESEARCH LINES → FOUR PLATFORMS → THREE ENGINEERING ROOTS → TWO EVIDENCE CHANNELS → ONE HUB</sub></p>
-
+<p align="center"><sub>SIRM — Synthetic Intelligence Reasoning Model · Синтетическая интеллектуальная модель рассуждений</sub></p>
+<p align="center"><sub>RFT — Resonant Field Theory · Резонансная теория поля</sub></p>
 
 ## Core development portfolio
 
@@ -56,13 +36,13 @@ The four strands are coordinated by this hub, but their results are **not interc
 > **Read the synthesis:** [Evgeny's Theory of Everything dissertation](https://github.com/RFT-SIRM/Evgeny-s-Theory-of-Everything/blob/main/DISSERTATION.md)
 ## Research and evidence
 
-The inverted network above is the visual index. Each emblem opens its canonical repository, formal result, release or evidence page. Colour identifies the type of workstream; it does not imply that every project shares one proof status.
+The ten badges above provide the visual index. Each emblem opens its canonical repository, formal result, release or evidence page. Colour identifies the type of workstream; it does not imply that every project shares one proof status.
 
 The full claim-by-claim record remains in the [research map](docs/research-map.md), [mathematical results register](docs/results.md), and [application programme guide](docs/application-programmes.md).
 
 ## Other exploratory application programmes
 
-The 15 principal nodes are not an exhaustive list of every experiment. [RFT-Invariant-Battery](https://github.com/RFT-SIRM/RFT-Invariant-Battery) remains an additional exploratory application; its status and limitations are kept in the [application programme register](docs/application-programmes.md).
+The ten header nodes are not an exhaustive list of every experiment. [RFT-Invariant-Battery](https://github.com/RFT-SIRM/RFT-Invariant-Battery) remains an additional exploratory application; its status and limitations are kept in the [application programme register](docs/application-programmes.md).
 
 ## Daily spectral computation record
 
@@ -78,7 +58,7 @@ The links below open the corresponding workflow runs and license details. A succ
 
 ## Historical engineering roots
 
-The three engineering repositories in the third tier are explicitly archived: [Rift Network](https://github.com/RFT-SIRM/Rift-Network), [Rift-L1 Blockchain](https://github.com/RFT-SIRM/Rift-L1-Blockchain), and [Agave Rift Scheduler](https://github.com/RFT-SIRM/agave-rift-scheduler). They are preserved as historical provenance, not presented as active systems. Live workflow indicators remain in the separate verification section.
+The three historical engineering repositories are explicitly archived: [Rift Network](https://github.com/RFT-SIRM/Rift-Network), [Rift-L1 Blockchain](https://github.com/RFT-SIRM/Rift-L1-Blockchain), and [Agave Rift Scheduler](https://github.com/RFT-SIRM/agave-rift-scheduler). They are preserved as historical provenance, not presented as active systems. Live workflow indicators remain in the separate verification section.
 
 ## Historical origin sequence
 
