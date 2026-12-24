@@ -176,6 +176,6 @@ Sources: [financial infrastructure](https://github.com/RFT-SIRM/SIRM-Financial-I
 
 [Research Map](research-map.md) · [Research Monographs](monographs.md) · [Mathematical Results](results.md) · [Architecture](architecture.md) · [Foundations](foundations.md) · [Application Programmes](application-programmes.md) · [AI Evidence Guide](https://github.com/RFT-SIRM/UltraCore-RFT/blob/main/AI_GUIDE.md)
 
-[![Docs CI](https://github.com/RFT-SIRM/UltraCore-RFT/actions/workflows/docs.yml/badge.svg?style=flat-square)](https://github.com/RFT-SIRM/UltraCore-RFT/actions/workflows/docs.yml)
+[Documentation build workflow](https://github.com/RFT-SIRM/UltraCore-RFT/actions/workflows/docs.yml)
 
 _Copyright 2026 Evgeniy Zaprudnov (RFT-SIRM). License: Apache 2.0._

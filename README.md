@@ -53,8 +53,7 @@ The four strands are coordinated by this hub, but their results are **not interc
 >
 > These documents are complementary, not interchangeable. The canonical texts remain in their respective repositories. See the [Research Monographs guide](docs/monographs.md).
 >
-> [![Read the dissertation](https://img.shields.io/badge/READ%20THE%20DISSERTATION-Research%20synthesis-5b4bc4?style=flat-square)](https://github.com/RFT-SIRM/Evgeny-s-Theory-of-Everything/blob/main/DISSERTATION.md)
-
+> **Read the synthesis:** [Evgeny's Theory of Everything dissertation](https://github.com/RFT-SIRM/Evgeny-s-Theory-of-Everything/blob/main/DISSERTATION.md)
 ## Research and evidence
 
 The inverted network above is the visual index. Each emblem opens its canonical repository, formal result, release or evidence page. Colour identifies the type of workstream; it does not imply that every project shares one proof status.
@@ -73,12 +72,9 @@ UltraCore-RFT runs the two canonical Phi-Genesis daily computational workloads i
 
 ## Verification and repository status
 
-These badges report the status of specific workflows only. They do not certify the entire research programme or transfer proof status between repositories.
+The links below open the corresponding workflow runs and license details. A successful workflow verifies only its scoped checks; it does not certify the entire research programme.
 
-[![Theory of Everything upstream verification](https://github.com/RFT-SIRM/UltraCore-RFT/actions/workflows/theory-of-everything.yml/badge.svg?style=flat-square)](https://github.com/RFT-SIRM/UltraCore-RFT/actions/workflows/theory-of-everything.yml)
-[![Docs CI](https://github.com/RFT-SIRM/UltraCore-RFT/actions/workflows/docs.yml/badge.svg?style=flat-square)](https://github.com/RFT-SIRM/UltraCore-RFT/actions/workflows/docs.yml)
-[![Pages deployment](https://github.com/RFT-SIRM/UltraCore-RFT/actions/workflows/pages.yml/badge.svg?style=flat-square)](https://github.com/RFT-SIRM/UltraCore-RFT/actions/workflows/pages.yml)
-[![Apache-2.0 license](https://img.shields.io/badge/License-Apache--2.0-blue.svg?style=flat-square)](LICENSE)
+[Theory of Everything upstream verification](https://github.com/RFT-SIRM/UltraCore-RFT/actions/workflows/theory-of-everything.yml) · [Docs CI](https://github.com/RFT-SIRM/UltraCore-RFT/actions/workflows/docs.yml) · [Pages deployment](https://github.com/RFT-SIRM/UltraCore-RFT/actions/workflows/pages.yml) · [Apache-2.0 license](LICENSE)
 
 ## Historical engineering roots
 
